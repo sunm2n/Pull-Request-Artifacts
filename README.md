@@ -20,4 +20,5 @@
 
 ## 예시
 
-- [sample2: 한영 전환 웹 페이지](https://github.com/sunm2n/Pull-Request-Artifacts/pull/3)
+- [sample1: 링크드인 회원 임베딩 아키텍처](https://github.com/sunm2n/Pull-Request-Artifacts/pull/2/artifacts)
+- [sample2: 한영 전환 웹 페이지](https://github.com/sunm2n/Pull-Request-Artifacts/pull/3/artifacts)
