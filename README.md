@@ -20,4 +20,4 @@
 
 ## 예시
 
-- [sample1: 링크드인 회원 임베딩 아키텍처](https://github.com/sunm2n/Pull-Request-Artifacts/pull/2)
+- [sample1: 링크드인 회원 임베딩 아키텍처](https://github.com/sunm2n/Pull-Request-Artifacts/pull/2/artifacts)
