@@ -17,3 +17,7 @@
 
 <img width="1366" height="776" alt="image" src="https://github.com/user-attachments/assets/fd01c43c-0958-4735-83e8-50f170d19830" />
 
+
+## 예시
+
+- [sample1: 링크드인 회원 임베딩 아키텍처](https://github.com/sunm2n/Pull-Request-Artifacts/pull/2)
